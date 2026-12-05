@@ -1,0 +1,79 @@
+{
+  "dane": {
+    "trening": 2399,
+    "test": "zamknięty do Z6"
+  },
+  "pipeline": {
+    "one_hot": [
+      "przeznaczenie",
+      "duzo_miejsca",
+      "trudny_teren",
+      "spory_bagaz",
+      "wyscigi",
+      "teren_sport",
+      "teren_wyczynowy"
+    ],
+    "bez_zmian": [
+      "ile_km"
+    ]
+  },
+  "drzewo": {
+    "max_depth": 4,
+    "criterion": "gini",
+    "random_state": 42,
+    "glebokosc": 4,
+    "liscie": 8
+  },
+  "zgodnosc_trening": 0.7357232180075032,
+  "zgodnosc_trening_z_czystymi_etykietami": null,
+  "progi_liczbowe": {
+    "ile_km": {
+      "drzewo": [],
+      "reguly": [
+        20,
+        100
+      ]
+    }
+  },
+  "wejscia_uzyte_przez_drzewo": [
+    "duzo_miejsca",
+    "przeznaczenie",
+    "spory_bagaz",
+    "teren_wyczynowy"
+  ],
+  "wejscia_uzyte_przez_reguly": [
+    "duzo_miejsca",
+    "ile_km",
+    "przeznaczenie",
+    "spory_bagaz",
+    "teren_sport",
+    "teren_wyczynowy",
+    "trudny_teren",
+    "wyscigi"
+  ],
+  "wejscia_pominiete_przez_drzewo": [
+    "ile_km",
+    "teren_sport",
+    "trudny_teren",
+    "wyscigi"
+  ],
+  "waznosc_cech": {
+    "spory_bagaz_tak": 0.165,
+    "teren_wyczynowy_jazda po lesie": 0.161,
+    "przeznaczenie_dalekie trasy": 0.158,
+    "przeznaczenie_jazda wyczynowa": 0.149,
+    "duzo_miejsca_tak": 0.136,
+    "przeznaczenie_dojazdy do pracy": 0.126,
+    "przeznaczenie_jazda sportowa": 0.104
+  },
+  "klasy_bez_wlasnego_liscia": [
+    "rower crossowy",
+    "rower gravelowy",
+    "rower miejski",
+    "rower mtb elektryczny",
+    "rower mtb xc",
+    "rower składany",
+    "rower szosowy"
+  ],
+  "uwaga": "zgodność liczona na treningu: mówi, jak drzewo odtwarza reguły silnika, nie o trafności w dziedzinie"
+}

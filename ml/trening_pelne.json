@@ -1,0 +1,79 @@
+{
+  "dane": {
+    "trening": 2399,
+    "test": "zamknięty do Z6"
+  },
+  "pipeline": {
+    "one_hot": [
+      "przeznaczenie",
+      "duzo_miejsca",
+      "trudny_teren",
+      "spory_bagaz",
+      "wyscigi",
+      "teren_sport",
+      "teren_wyczynowy"
+    ],
+    "bez_zmian": [
+      "ile_km"
+    ]
+  },
+  "drzewo": {
+    "max_depth": null,
+    "criterion": "gini",
+    "random_state": 42,
+    "glebokosc": 6,
+    "liscie": 15
+  },
+  "zgodnosc_trening": 1.0,
+  "zgodnosc_trening_z_czystymi_etykietami": null,
+  "progi_liczbowe": {
+    "ile_km": {
+      "drzewo": [
+        19.0,
+        20.5,
+        100.5
+      ],
+      "reguly": [
+        20,
+        100
+      ]
+    }
+  },
+  "wejscia_uzyte_przez_drzewo": [
+    "duzo_miejsca",
+    "ile_km",
+    "przeznaczenie",
+    "spory_bagaz",
+    "teren_sport",
+    "teren_wyczynowy",
+    "trudny_teren",
+    "wyscigi"
+  ],
+  "wejscia_uzyte_przez_reguly": [
+    "duzo_miejsca",
+    "ile_km",
+    "przeznaczenie",
+    "spory_bagaz",
+    "teren_sport",
+    "teren_wyczynowy",
+    "trudny_teren",
+    "wyscigi"
+  ],
+  "wejscia_pominiete_przez_drzewo": [],
+  "waznosc_cech": {
+    "spory_bagaz_tak": 0.111,
+    "teren_wyczynowy_jazda po lesie": 0.108,
+    "przeznaczenie_dalekie trasy": 0.106,
+    "przeznaczenie_jazda wyczynowa": 0.1,
+    "duzo_miejsca_tak": 0.092,
+    "trudny_teren_tak": 0.085,
+    "przeznaczenie_dojazdy do pracy": 0.085,
+    "ile_km": 0.077,
+    "przeznaczenie_jazda sportowa": 0.07,
+    "wyscigi_nie": 0.056,
+    "teren_sport_jazda po lesie": 0.055,
+    "wyscigi_tak": 0.054
+  },
+  "klasy_bez_wlasnego_liscia": [],
+  "uwaga": "zgodność liczona na treningu: mówi, jak drzewo odtwarza reguły silnika, nie o trafności w dziedzinie"
+}

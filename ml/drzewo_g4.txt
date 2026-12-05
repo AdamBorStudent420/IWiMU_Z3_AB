@@ -1,0 +1,22 @@
+|--- przeznaczenie_dalekie trasy <= 0.5
+|   |--- przeznaczenie_jazda wyczynowa <= 0.5
+|   |   |--- przeznaczenie_dojazdy do pracy <= 0.5
+|   |   |   |--- przeznaczenie_jazda sportowa <= 0.5
+|   |   |   |   |--- class: rower fatbike
+|   |   |   |--- przeznaczenie_jazda sportowa >  0.5
+|   |   |   |   |--- class: rower triathlonowy
+|   |   |--- przeznaczenie_dojazdy do pracy >  0.5
+|   |   |   |--- duzo_miejsca_tak <= 0.5
+|   |   |   |   |--- class: rower składany elektryczny
+|   |   |   |--- duzo_miejsca_tak >  0.5
+|   |   |   |   |--- class: rower miejski elektryczny
+|   |--- przeznaczenie_jazda wyczynowa >  0.5
+|   |   |--- teren_wyczynowy_jazda po lesie <= 0.5
+|   |   |   |--- class: rower bmx
+|   |   |--- teren_wyczynowy_jazda po lesie >  0.5
+|   |   |   |--- class: rower mtb full
+|--- przeznaczenie_dalekie trasy >  0.5
+|   |--- spory_bagaz_tak <= 0.5
+|   |   |--- class: rower mtb hardtail
+|   |--- spory_bagaz_tak >  0.5
+|   |   |--- class: rower trekkingowy
